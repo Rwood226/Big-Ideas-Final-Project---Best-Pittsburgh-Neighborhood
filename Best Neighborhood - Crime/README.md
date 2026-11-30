@@ -1,6 +1,6 @@
 Crime is a necessary statistic when evaluating the best neighborhood. To do this, I used arrest data.  
 
-The first code block takes the spreadsheet and organizes it by neighborhood. It then reports how many crimes occured in each neighborhood during 2024, 2025, and October 31, 2026. It also reports a percentage trend between 2024 and 2025, as well as a total trend from 2024 and 2026. Finally, a Total column reports the total crime in each neighborhood.  
+The first code block takes the spreadsheet and organizes it by neighborhood. It then reports how many crimes occured in each neighborhood during 2024, 2025, and up to October 31, 2026. It also reports a percentage trend between 2024 and 2025, as well as a total trend from 2024 and 2026. Finally, a Total column reports the total crime in each neighborhood.  
 
 
 The second code block aims to quantify these numbers into a simple Safety Score. The formula used is given below:  
